@@ -1,6 +1,19 @@
 # Local .terraform directories
 .terraform/
+# Terraform local files
+**/.terraform/*
+*.tfstate
+*.tfstate****.tfplan
+*.tf***s
+*.tfvars.json
+crash.log***ash.*.log
 
+# Local credentials
+*****
+*.key
+
+# IDE
+***code/
 # .tfstate files
 *.tfstate
 *.tfstate.*
